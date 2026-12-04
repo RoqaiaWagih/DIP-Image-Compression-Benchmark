@@ -1,7 +1,0 @@
-codec,family,BD-rate PSNR (%),PSNR overlap (dB),BD-rate MS-SSIM (%),MS-SSIM overlap (dB)
-Cheng2020-Anchor,learned,-65.5,28.6 to 35.4,-57.2,11.2 to 19.5
-Scale Hyperprior,learned,-56.0,27.6 to 35.4,-49.3,10.8 to 19.5
-AVIF,classical,-54.5,26.7 to 35.4,-43.2,9.8 to 19.5
-Factorized Prior,learned,-46.1,26.9 to 35.4,-46.8,10.5 to 19.5
-JPEG2000,classical,-45.7,29.1 to 35.4,-20.8,11.4 to 19.5
-WebP,classical,-35.6,29.2 to 35.4,-21.0,12.2 to 18.8
