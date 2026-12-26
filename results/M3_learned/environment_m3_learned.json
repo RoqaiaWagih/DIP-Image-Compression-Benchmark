@@ -1,0 +1,23 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "compressai": "1.2.8",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "pillow": "13.0.0",
+  "pytorch_msssim": "1.0.0",
+  "run_device": "cuda",
+  "gpu": "Tesla T4",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "cpu_threads_timing": 1,
+  "seed": 42,
+  "pilot": false,
+  "pad_mode": "constant",
+  "pad_multiple": 64,
+  "header_bytes": 4,
+  "images": {
+    "CLIC": 32,
+    "Kodak": 24,
+    "Tecnick": 100
+  }
+}
